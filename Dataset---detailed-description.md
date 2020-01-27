@@ -2,11 +2,10 @@ This dataset provided by small startup whose product is online courses and tasks
 1. Courses - set of tasks for self-development in particular order. User has to complete first task to get access to the next. In most cases, course tasks are represented as an ordered list, but, sometimes, it is possible that there’s a fork. In this case there might be more than one task in the course with the same order value.
 2. Social tasks - standalone tasks to complete in collaboration with different users (either as a pair or as a group).
 
+Product is monetized by subscription for particular period, called season. called season. So, there’s a need to calculate some of the metrics by period, and not on a daily basis. Seasons are approx. but not always equal to 4 weeks. To be able to calculate these metrics on a period basis,  there’s one more file added to the data: ‘\\data\\time_periods_df.csv’. Each line of this file contains time period ID (starting from 2, as data was not collected for the very first season), start date and end date.
+
 The most important data is provided in the file ‘\\data\\user_events_df.csv’. Each line of this file contains one user event related to the task taken by particular user. Here is the attribute-level specification for this file:
-
-
 ***
- 
 1. date - Timestamp of the event
 2. user_id - Unique ID of the user
 3. is_course:
@@ -25,3 +24,4 @@ The most important data is provided in the file ‘\\data\\user_events_df.csv’
    * cancelled - rare event when task is cancelled systematically
 7. order - Task order in the course, for social tasks is always 1
 8. is_last - If task is last in the course, for social tasks is always False 
+***
