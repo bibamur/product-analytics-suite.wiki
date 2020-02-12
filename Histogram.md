@@ -12,11 +12,11 @@ Event is configurable, event conditions can be changed depending on the need. Fo
 ***
 
 event_1_key = 'Social tasks done'
-event_1 = 
-   { 
-      'is_course': False, # This parameter means that this event represents Social task
-      'action_type': 'done' 
-   }
+event_1 =  
+   {  
+      'is_course': False, # This parameter means that this event represents Social task  
+      'action_type': 'done'  
+   }  
 
 ***
 
