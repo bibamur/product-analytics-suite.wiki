@@ -9,8 +9,8 @@ It is using the dataset provided by small startup whose product is online course
 
 # Product analysis tools
 Following tools are included in this repository:
-1. Histogram
-2. Scatter plot (Bivariate analysis)
-3. Event counts - total and unique
-4. Retention (daily and by time period)
-5. Funnels
+1. [Histogram](https://github.com/bibamur/product-analytics-suite/wiki/Histogram)
+2. [Scatter plot (Bivariate analysis)](https://github.com/bibamur/product-analytics-suite/wiki/Scatter-plot-(bivariate-analysis))
+3. [Event counts - total and unique](https://github.com/bibamur/product-analytics-suite/wiki/Event-counts---total-and-unique-(daily-and-per-period))
+4. [Retention (daily and by time period)](https://github.com/bibamur/product-analytics-suite/wiki/Retention---daily-and-by-time-period)
+5. [Funnels](https://github.com/bibamur/product-analytics-suite/wiki/Funnels)
