@@ -10,7 +10,9 @@ Python script ‘\\Tools_for_user_cohorts\\histogram_and_scatter.py’ contains 
 Event is configurable, event conditions can be changed depending on the need. Following code snippet represents conditions for the Social task event:
 
 `event_1_key = 'Social tasks done'
+
 event_1 = 
+
      { # your event can be here!
     'is_course': False, #Social task`
     'action_type': 'done' `
