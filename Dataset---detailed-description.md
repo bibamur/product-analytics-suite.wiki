@@ -1,4 +1,4 @@
-This dataset is provided by small startup whose product is online courses and tasks for self development and entertainment. Users of this product get access to the multiple tasks organized into two types of activities: 
+This dataset is provided by small startup whose product is online courses and tasks for self development and entertainment. Users of this product get access to multiple tasks organized into two types of activities: 
 1. Courses - set of tasks for self-development in particular order. User has to complete first task to get access to the next. In most cases, course tasks are represented as an ordered list, but, sometimes, it is possible that there’s a fork. In this case there might be more than one task in the course with the same order value.
 2. Social tasks - standalone tasks to complete in collaboration with different users (either as a pair or as a group).
 
