@@ -5,8 +5,12 @@ This repository is created by Dmitrii Murzin for (self-)education purpose and op
 It is using the dataset provided by small startup whose product is online courses and tasks for self development and entertainment. [See the detailed description of the dataset here](https://github.com/bibamur/product-analytics-suite/wiki/Dataset---detailed-description).
 
 
-Following tools are included in this repository:
-1. Basic tools for creation of user cohorts - histogram and bivariate analysis(scatter plot).
-2. Segmentation report - simple counts of the particular events daily or by period for particular user cohort.
-3. Retention calculation - daily or by time period.
-4. Funnels (first event should be in the time period).
+
+
+# Product analysis tools
+1. Following tools are included in this repository:
+2. Histogram
+3. Scatter plot (Bivariate analysis)
+4. Event counts - total and unique
+5. Retention (daily and by time period)
+6. Funnels
