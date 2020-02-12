@@ -8,9 +8,9 @@ It is using the dataset provided by small startup whose product is online course
 
 
 # Product analysis tools
-1. Following tools are included in this repository:
-2. Histogram
-3. Scatter plot (Bivariate analysis)
-4. Event counts - total and unique
-5. Retention (daily and by time period)
-6. Funnels
+Following tools are included in this repository:
+1. Histogram
+2. Scatter plot (Bivariate analysis)
+3. Event counts - total and unique
+4. Retention (daily and by time period)
+5. Funnels
