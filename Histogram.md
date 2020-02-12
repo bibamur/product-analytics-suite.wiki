@@ -18,8 +18,10 @@ event_1 =
    }  
 ```
 
-There are 2 variations on how the events population is picked are implemented:
-All user events in the dataset (on previous screenshot)
-All user events in her first time period - this is needed to understand what experience users get during their first time period (see below) 
+There are 2 variations on how the events population is picked are implemented:  
+1. All user events in the dataset (on previous screenshot)
+2. All user events in her first time period - this is needed to understand what experience users get during their first time period (see below) 
+
+![Histogram on users who complete certain number of Social tasks ](https://github.com/bibamur/product-analytics-suite/blob/master/_Images/Hist_3_social_all_time.png)
 
 **Note**: Calculation for users that have zero is underestimated. It happens because it is impossible to detect users who bought the product but didn’t generate a single event. To avoid it, it is necessary to add events on user acquisition into the dataset.
