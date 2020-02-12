@@ -1,11 +1,10 @@
 Hello!
 
-This repository is created by Dmitrii Murzin for (self-)education purpose and open for everyone who would like to use it. It contains basic tools for product analytics implemented in Python. The approach to the analysis is based on the model of user events: each event is a particular action performed by user in the product (e.g. when user starts or completes particular course assignment).
+This repository is created by Dmitrii Murzin for (self-)education purpose and open for everyone who would like to use it. It contains basic tools for product analytics implemented in Python. The approach to the analysis is based on the model of user events: each event is a particular action performed by user in the product.
 
-It is using the dataset provided by small startup whose product is online courses and tasks for self development and entertainment. [See the detailed description of the dataset here](https://github.com/bibamur/product-analytics-suite/wiki/Dataset---detailed-description).
+Repository contains dataset provided by small startup whose product is online courses and tasks for self development and entertainment. Each event in the dataset represents user action related to particular task.  
 
-
-
+[See the detailed description of the dataset here](https://github.com/bibamur/product-analytics-suite/wiki/Dataset---detailed-description).  
 
 # Product analysis tools
 Following tools are included in this repository:
