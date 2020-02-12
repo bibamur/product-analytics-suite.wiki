@@ -1,4 +1,4 @@
-Funnel is a bar chart where each bar corresponds to a number of users who reached a specific event in the given ordered events sequence. This event sequence is also called funnel. E.g. if [A, B, C, D] is the funnel, to reach the event B user has to have event A and then event B. All intermediate events do not count, i.e. if user executed events are A->C->B then the user only reached the second step in the funnel. Here some more examples:
+Funnel is a bar chart where each bar corresponds to a number of users who reached a specific event in the given ordered events sequence. This event sequence is also called funnel. E.g. if [A, B, C, D] is the funnel, to reach the event B user has to have event A and then event B. All intermediate events do not count, i.e. if user executed events are A->C->B then the she only reached the second step in the funnel. Here some more examples:
 
 **Funnel**: [A,B,C,D]  
 **User events**:  
