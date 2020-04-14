@@ -7,4 +7,4 @@ Script building the same graph by time period is located in ‘/event_counts/eve
 
 
 Here is how this graph looks for 3 event counts on a daily basis (Total tasks started, Total tasks done, Total tasks skipped):
-![Total number of events on a daily basis](https://raw.githubusercontent.com/bibamur/product-analytics-suite/master/_Images/Event_counts_daily_total.png)
+![Total number of events on a daily basis](https://raw.githubusercontent.com/bibamur/product-analytics-suite/master/_images/Event_counts_daily_total.png)
