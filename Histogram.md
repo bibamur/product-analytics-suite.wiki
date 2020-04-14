@@ -28,6 +28,6 @@ Event list is configurable, event conditions can be changed in config depending 
   ]
 ```
 
-![Histogram on users who complete certain number of Social tasks ](https://github.com/bibamur/product-analytics-suite/blob/master/_Images/Hist_3_social_all_time.png)
+![Histogram on users who complete certain number of Social tasks ](https://github.com/bibamur/product-analytics-suite/blob/master/_images/Hist_3_social_all_time.png)
 
 **Note**: Calculation for users that have zero is underestimated. It happens because it is impossible to detect users who bought the product but didn’t generate a single event. To avoid it, it is necessary to add events on user acquisition into the dataset.
