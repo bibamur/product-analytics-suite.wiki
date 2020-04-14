@@ -11,4 +11,4 @@ Funnel is a bar chart where each bar corresponds to a number of users who reache
 
 
 Python script ‘/funnels/funnels.py’ takes funnel definition from config file '/funnels/funnels_config.json' and builds the following funnel for a specific time period:
-![Funnels for two courses](https://raw.githubusercontent.com/bibamur/product-analytics-suite/master/_Images/Funnels.png)
+![Funnels for two courses](https://raw.githubusercontent.com/bibamur/product-analytics-suite/master/_images/Funnels.png)
