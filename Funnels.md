@@ -10,7 +10,5 @@ Funnel is a bar chart where each bar corresponds to a number of users who reache
 6. And so on…
 
 
-Python script ‘\\Funnels\funnels.py’ takes input file ‘\Funnels\\funnels_in_question.csv’ as input and builds the following funnels for a specific time period:
+Python script ‘/funnels/funnels.py’ takes funnel definition from config file '/funnels/funnels_config.json' and builds the following funnel for a specific time period:
 ![Funnels for two courses](https://raw.githubusercontent.com/bibamur/product-analytics-suite/master/_Images/Funnels.png)
-
-File ‘\\Funnels\\funnels_in_question.csv’ contains the definition of two funnels for Course 33 and Course 69. 
