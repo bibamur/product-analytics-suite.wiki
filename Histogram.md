@@ -1,26 +1,32 @@
 Histogram is a useful tool for users segmentation.
 
 Histogram is needed to understand the adoption of the particular feature by the users. E.g. I want to see how often users really engage into social tasks. Average number doesn't give a lot of information as it might be distributed very unequally. So histogram provides real distribution.
-For example,I can calculate how many social tasks are picked by users:
+For example,I can calculate how many social and course tasks are picked by users.
 
-Python script ‘\\Tools_for_user_cohorts\\histogram_and_scatter.py’ contains the code that is generating the histogram for two events:
-* Course task started
-* Social task started
+Python script ‘../hist/hist.py’ contains the code that is generating the histogram for two events:
+* Course Task Started
+* Social Task Started
 
-Event is configurable, event conditions can be changed depending on the need. Following code snippet represents conditions for the Social task event:
+Event list is configurable, event conditions can be changed in config depending on the need. Following json snippet represents conditions for the histogram:
 
 ```
-event_1_key = 'Social tasks done'  
-event_1 =  
-   {  
-      'is_course': False # This parameter being False means that this event represents Social task  
-      'action_type': 'done'  
-   }  
+  "events": [
+    {
+      "name": "Course Task Started",
+      "conditions": {
+        "action_type": "started",
+        "is_course": true
+      }
+    },
+    {
+      "name": "Social Task Started",
+      "conditions": {
+        "action_type": "started",
+        "is_course": false
+      }
+    }
+  ]
 ```
-
-There are 2 variations on how the events population is picked are implemented:  
-1. All user events in the dataset (on previous screenshot)
-2. All user events in her first time period - this is needed to understand what experience users get during their first time period (see below) 
 
 ![Histogram on users who complete certain number of Social tasks ](https://github.com/bibamur/product-analytics-suite/blob/master/_Images/Hist_3_social_all_time.png)
 
